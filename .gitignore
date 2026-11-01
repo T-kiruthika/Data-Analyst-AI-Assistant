@@ -1,0 +1,42 @@
+# 1. Secrets & API Keys (CRITICAL: Never push .env)
+.env
+
+# 2. Virtual Environments & Node Dependencies
+venv/
+.venv/
+env/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# 3. Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# 4. Local Runtime Workspace & Databases
+system_workspace/
+data/processed/
+data/audit_logs/
+data/raw/archive/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite-journal
+*.bak
+swarm_system.log
+
+# 5. Local Bundling & Helper Scripts
+bundled_architecture/
+bundle.py
+hide_keys.py
+clean_repo_for_github.py
+
+# 6. OS & IDE Artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+!/data/raw/*.sqlite
+!/data/raw/**/*.sqlite
