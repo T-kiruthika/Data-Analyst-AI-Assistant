@@ -40,3 +40,6 @@ clean_repo_for_github.py
 Thumbs.db
 !/data/raw/*.sqlite
 !/data/raw/**/*.sqlite
+benchmark_output/audit_tmp/
+benchmark_output/processed_tmp/
+benchmark_output/workspace_tmp/

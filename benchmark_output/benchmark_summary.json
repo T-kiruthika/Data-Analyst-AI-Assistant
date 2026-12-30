@@ -1,0 +1,98 @@
+{
+  "token_compression_82col": {
+    "raw_tokens_div4": 1337256,
+    "xray_tokens_div4": 793,
+    "reduction_pct": 99.941,
+    "tokens_per_1k_at_10k": 79.3,
+    "tokens_per_1k_at_50k": 15.86
+  },
+  "benign_control_n100": {
+    "passed": 100,
+    "false_positives": 0,
+    "fp_rate_pct": 0.0
+  },
+  "fault_injection_n500": {
+    "Class A: Hallucinated DSL Tool Names": {
+      "n": 100,
+      "intercepted": 100,
+      "detection_pct": 100.0
+    },
+    "Class B: Semantic Armor PK/PII Imputation": {
+      "n": 100,
+      "intercepted": 100,
+      "detection_pct": 100.0
+    },
+    "Class C: Statistical Drift (D_KS > 0.10)": {
+      "n": 100,
+      "intercepted": 100,
+      "detection_pct": 100.0
+    },
+    "Class D: Destructive dropna / OS Script": {
+      "n": 100,
+      "intercepted": 100,
+      "detection_pct": 100.0
+    },
+    "Class E: Upstream Crash / Buffer Overflow": {
+      "n": 100,
+      "intercepted": 100,
+      "detection_pct": 100.0
+    }
+  },
+  "ablation_5way": [
+    {
+      "Configuration": "1. Raw Uncleaned",
+      "Mean_Score": 93.96,
+      "Mean_Retention_Pct": 100.0,
+      "Mean_Validity_Pct": 81.81,
+      "PK_Integrity_Pct": 100.0
+    },
+    {
+      "Configuration": "2. Naive Pandas (dropna)",
+      "Mean_Score": 92.5,
+      "Mean_Retention_Pct": 85.47,
+      "Mean_Validity_Pct": 81.97,
+      "PK_Integrity_Pct": 100.0
+    },
+    {
+      "Configuration": "3. Deterministic Shield Only (No LLM)",
+      "Mean_Score": 93.88,
+      "Mean_Retention_Pct": 100.0,
+      "Mean_Validity_Pct": 81.43,
+      "PK_Integrity_Pct": 100.0
+    },
+    {
+      "Configuration": "4. Unshielded Single LLM (Modeled)",
+      "Mean_Score": 94.51,
+      "Mean_Retention_Pct": 100.0,
+      "Mean_Validity_Pct": 81.94,
+      "PK_Integrity_Pct": 75.0
+    },
+    {
+      "Configuration": "5. Proposed Swarm + Armored DSL",
+      "Mean_Score": 99.77,
+      "Mean_Retention_Pct": 100.0,
+      "Mean_Validity_Pct": 100.0,
+      "PK_Integrity_Pct": 100.0
+    }
+  ],
+  "local_latency_ms": [
+    {
+      "Scale": "Small (1,500 rows)",
+      "p50_ms": 149.7,
+      "p95_ms": 217.8,
+      "p99_ms": 217.9
+    },
+    {
+      "Scale": "Medium (10,000 rows)",
+      "p50_ms": 762.3,
+      "p95_ms": 868.5,
+      "p99_ms": 888.4
+    },
+    {
+      "Scale": "Large (50,000 rows)",
+      "p50_ms": 3576.9,
+      "p95_ms": 3812.9,
+      "p99_ms": 3856.7
+    }
+  ]
+}
