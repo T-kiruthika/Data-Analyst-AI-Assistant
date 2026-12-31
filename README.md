@@ -9,7 +9,7 @@
 [![React 19](https://img.shields.io/badge/Frontend-React%2019%20%7C%20Vite%20%7C%20Tailwind-06B6D4?logo=react&logoColor=white)](https://react.dev/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-emerald.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-**[📄 Read the Published Research Paper on Zenodo (CERN)](https://doi.org/10.5281/zenodo.23682750)** • **[📊 View Sample Executive BI Dossier (PDF)](assets/Executive_BI_Dossier_Sample.pdf)**
+**[📄 Read the Published Research Paper on Zenodo (CERN)](https://doi.org/10.5281/zenodo.23682749)** • **[📊 View Sample Executive BI Dossier (PDF)](assets/Executive_BI_Dossier_Sample.pdf)**
 
 </div>
 
