@@ -3,7 +3,7 @@
 # Data Analyst AI Assistant
 ### A Semantically Armored Multi-Agent Framework and Deterministic Execution Engine for Autonomous Data Hygiene and Executive Business Intelligence
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23682750.svg)](https://doi.org/10.5281/zenodo.23682750)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23682749.svg)](https://doi.org/10.5281/zenodo.23682749)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Backend-Flask%20%7C%20Pandas%20%7C%20SciPy-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![React 19](https://img.shields.io/badge/Frontend-React%2019%20%7C%20Vite%20%7C%20Tailwind-06B6D4?logo=react&logoColor=white)](https://react.dev/)
@@ -191,8 +191,8 @@ If you reference or build upon this architecture in your academic research, plea
   month     = oct,
   publisher = {Zenodo},
   version   = {v2},
-  doi       = {10.5281/zenodo.23682750},
-  url       = {https://doi.org/10.5281/zenodo.23682750}
+  doi       = {10.5281/zenodo.23682749},
+  url       = {https://doi.org/10.5281/zenodo.23682749}
 }
 ```
 
