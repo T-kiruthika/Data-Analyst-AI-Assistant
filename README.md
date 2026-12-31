@@ -201,5 +201,5 @@ If you reference or build upon this architecture in your academic research, plea
 ## 📜 License & Author
 
 * **Author:** Kiruthika Thanikachalam (B.Tech in Artificial Intelligence & Data Science)
-* **ORCID / Preprint Record:** [https://doi.org/10.5281/zenodo.23682750](https://doi.org/10.5281/zenodo.23682750)
+* **ORCID / Preprint Record:** [https://doi.org/10.5281/zenodo.23682749](https://doi.org/10.5281/zenodo.23682749)
 * **License:** Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
